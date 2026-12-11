@@ -11,7 +11,7 @@
 
 ## Project Overview
 **TechNews** is a technology news portal developed across three progressive stages for the mid-semester evaluation:
-1. **Plain HTML5 (`HTML/`)** — Core page layouts, forms, tables, and navigation.
+1. **Plain HTML (`HTML/`)** — Core page layouts, forms, tables, and navigation.
 2. **Bootstrap 5 (`BOOTSTRAP/`)** — Responsive layouts using Bootstrap 5 grid, cards, forms, and tables.
 3. **PHP & MySQL (`php/`)** — Server-side dynamic pages connected to MySQL (`technews_db`) using PDO prepared statements, HTML output escaping, and session-based login.
 
