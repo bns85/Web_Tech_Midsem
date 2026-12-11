@@ -50,7 +50,7 @@ The PHP & MySQL version implements the following article management operations:
 | View articles | Implemented |
 | Edit articles | Implemented |
 | Delete articles | Implemented |
-| Add new articles | Not implemented |
+| Add new articles | implemented |
 
 ---
 
